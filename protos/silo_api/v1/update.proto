@@ -1,0 +1,5 @@
+syntax = "proto3";
+
+package silo_api.v1;
+
+option go_package = "sunchangpeng.com/silo_api/v1;api";

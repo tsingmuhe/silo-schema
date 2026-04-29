@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+package silo_api.v1;
+
+import "silo_api/v1/photo.proto";
+
+option go_package = "sunchangpeng.com/silo_api/v1;api";
+
+enum UserStatus {
+  USER_STATUS_UNSPECIFIED = 0;
+  USER_STATUS_ONLINE = 1;
+  USER_STATUS_RECENTLY = 2;
+  USER_STATUS_LAST_WEEK = 3;
+  USER_STATUS_LAST_MONTH = 4;
+  USER_STATUS_OFFLINE = 5;
+}
+
+message User {
+  int64  id = 1;
+  string user_name = 2;
+  UserStatus status = 3;
+  Photo  photo = 4;
+}

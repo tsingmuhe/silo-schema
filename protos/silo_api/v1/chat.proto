@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+package silo_api.v1;
+
+import "silo_api/v1/photo.proto";
+
+option go_package = "sunchangpeng.com/silo_api/v1;api";
+
+enum ChatType {
+  CHAT_TYPE_UNSPECIFIED = 0;
+  CHAT_TYPE_PRIVATE = 1;
+  CHAT_TYPE_GROUP = 2;
+}
+
+message Chat {
+  int64 id = 1;
+  ChatType chat_type = 2;
+  string title = 3;
+  Photo photo = 4;
+}
+
