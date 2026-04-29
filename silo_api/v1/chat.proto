@@ -19,3 +19,8 @@ message Chat {
   Photo photo = 4;
 }
 
+message ChatMember {
+  int64 id = 1;
+  int64 inviter_user_id = 2;
+  int32 joined_chat_date = 3;
+}

@@ -16,8 +16,8 @@ enum UserStatus {
 }
 
 message User {
-  int64  id = 1;
+  int64 id = 1;
   string user_name = 2;
   UserStatus status = 3;
-  Photo  photo = 4;
+  Photo photo = 4;
 }

@@ -10,8 +10,8 @@ message Message {
   int64 chat_id = 3;
   int64 sender_id = 4;
   int64 receiver_id = 5;
-  int64  content_type = 6;
-  bytes  content = 7;
-  int32  date = 8;
+  int64 content_type = 6;
+  bytes content = 7;
+  int32 date = 8;
   int32 edit_date = 9;
 }
